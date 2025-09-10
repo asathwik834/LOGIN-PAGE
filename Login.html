@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login & Signup - Single Access Web App</title>
+  <link rel="stylesheet" href="Login.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <!-- Login Form -->
+    <form id="login-form">
+      <h2>Login to Your Account</h2>
+
+      <label for="login-username">Username or Email</label>
+      <input type="text" id="login-username" name="username" placeholder="Enter your username or email" required />
+
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" name="password" placeholder="Enter your password" required />
+
+      <div id="error-message"></div>
+
+      <button type="submit" class="btn">Login</button>
+
+      <p class="switch-auth">
+        Don't have an account? <a id="show-signup" href="javascript:void(0)">Sign up here</a>
+      </p>
+    </form>
+
+    <!-- Signup Form -->
+    <form id="signup-form" style="display:none;">
+      <h2>Create an Account</h2>
+
+      <label for="signup-fullname">Full Name</label>
+      <input type="text" id="signup-fullname" name="fullname" placeholder="Enter your full name" required />
+
+      <label for="signup-email">Email</label>
+      <input type="email" id="signup-email" name="email" placeholder="Enter your email" required />
+
+      <label for="signup-username">Username</label>
+      <input type="text" id="signup-username" name="username" placeholder="Choose a username" required />
+
+      <label for="signup-password">Password</label>
+      <input type="password" id="signup-password" name="password" placeholder="Create a password" required />
+
+      <label for="signup-confirm-password">Confirm Password</label>
+      <input type="password" id="signup-confirm-password" name="confirm-password" placeholder="Confirm your password" required />
+
+      <div id="signup-error-message"></div>
+
+      <button type="submit" class="btn">Sign Up</button>
+
+      <p class="switch-auth">
+        Already have an account? <a id="show-login" href="javascript:void(0)">Login here</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="Login.js"></script>
+</body>
+</html>
